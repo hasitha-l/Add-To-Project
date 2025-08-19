@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom theme attributes for colors -->
+    <attr name="app_colorBackground" format="color"/>
+    <attr name="app_text_primary" format="color"/>
+    <attr name="app_text_secondary" format="color"/>
+    <attr name="card_background" format="color"/>
+    <attr name="error_color" format="color"/>
+    <attr name="app_background" format="color"/>
+    <!-- Add other custom colors if you want them as theme attributes -->
+</resources>

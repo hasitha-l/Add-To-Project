@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors (Light Theme) -->
+    <color name="colorPrimary">#2E7D32</color> <!-- Deep Green -->
+    <color name="colorPrimaryVariant">#1B5E20</color> <!-- Darker Green for status bar -->
+    <color name="colorOnPrimary">#FFFFFF</color> <!-- White text on green buttons -->
+
+    <!-- Secondary Brand Colors (Standard placeholders) -->
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00796B</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Custom App Colors for Light Theme -->
+    <color name="app_background">#F8FBF8</color> <!-- Off-White -->
+    <color name="text_primary">#333333</color> <!-- Dark Gray text -->
+    <color name="text_secondary">#666666</color> <!-- Medium Gray text -->
+    <color name="card_background">#FFFFFF</color> <!-- White for cards -->
+    <color name="error_color">#D32F2F</color> <!-- Standard Red for errors -->
+
+    <color name="green_primary">#4CAF50</color> <!-- A common green -->
+    <color name="green_variant">#388E3C</color> <!-- A darker variant -->
+    <color name="green_secondary">#C8E6C9</color> <!-- A lighter variant -->
+
+    <!-- Bottom Navigation Item Colors (Light Mode) - Adjusted for new theme -->
+    <color name="bottom_nav_item_selector">#666666</color> <!-- Medium Gray for unselected items -->
+    <color name="bottom_nav_item_color_selected">#2E7D32</color> <!-- Deep Green for selected item -->
+</resources>

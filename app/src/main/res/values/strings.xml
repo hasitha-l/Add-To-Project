@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Pet Care Pro</string>
+    <string name="google_maps_key">AIzaSyCMrUuoIRjgfz45TJM6a2WR55F3OC85oeg</string>
+
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="get_directions">Get Directions</string>
+    <string name="logout">Logout</string>
+    <string name="save">Save</string>
+
+    <string name="invalid_password">Invalid password</string>
+    <string name="email_in_use">Email already in use</string>
+    <string name="password_mismatch">Passwords do not match</string>
+
+    <string name="home_title">Welcome to PetCare Pro</string>
+    <string name="daily_checklist">Daily Checklist</string>
+    <string name="add_task">Add Task</string>
+    <string name="pet_profile">Pet Profile</string>
+    <string name="reminders">Reminders</string>
+    <string name="nearby_vets">Nearby Vets</string>
+    <string name="settings">Settings</string>
+    <string name="activity_tracking">Activity Tracking</string>
+    <string name="community">Community Feed</string>
+    <string name="health_records">Health Records</string>
+    <string name="maps">Maps</string>
+
+    <string name="upload_new_photo">Upload New Photo</string>
+    <string name="upload_prescription">Upload Prescription</string>
+    <string name="upload_vaccination">Upload Vaccination Record</string>
+    <string name="view_uploads">View Previous Uploads</string>
+
+    <string name="add_reminder">Add Reminder</string>
+    <string name="reminder_type">Type</string>
+    <string name="reminder_date">Date</string>
+    <string name="reminder_time">Time</string>
+    <string name="enable_notification">Enable Notification</string>
+    <string name="task_title">Task Title</string>
+    <string name="task_frequency">Frequency</string>
+    <string name="task_notes">Notes</string>
+    <string name="save_task">Save Task</string>
+    <string-array name="reminder_types">
+        <item>Feed</item>
+        <item>Walk</item>
+        <item>Vet Visit</item>
+        <item>Medication</item>
+    </string-array>
+    <string name="feed">Feed</string>
+    <string name="walk">Walk</string>
+    <string name="play">Play</string>
+    <string name="medication">Medication</string>
+
+    <string name="edit_profile">Edit Profile</string>
+    <string name="notification_preferences">Notification Preferences</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="about_us">About Us</string>
+
+    <string name="tracking_status">Tracking...</string>
+    <string name="tracking_moving">Pet is moving!</string>
+    <string name="tracking_still">Pet is still.</string>
+
+    <string name="privacy_policy_text">
+        &lt;h1&gt;Privacy Policy&lt;/h1&gt;
+        &lt;p&gt;This Privacy Policy governs the manner in which Pet Care Pro collects, uses, maintains, and discloses information collected from users (each, a "User") of the Pet Care Pro mobile application ("App").&lt;/p&gt;
+
+        &lt;h2&gt;Personal Identification Information&lt;/h2&gt;
+        &lt;p&gt;We may collect personal identification information from Users in a variety of ways, including, but not limited to, when Users visit our App, register on the App, and in connection with other activities, services, features or resources we make available on our App. Users may be asked for, as appropriate, name, email address, and pet information.&lt;/p&gt;
+
+        &lt;h2&gt;Non-personal Identification Information&lt;/h2&gt;
+        &lt;p&gt;We may collect non-personal identification information about Users whenever they interact with our App. Non-personal identification information may include the device name, the type of mobile device, and technical information about Users means of connection to our App, such as the operating system and the Internet service providers utilized and other similar information.&lt;/p&gt;
+
+        &lt;h2&gt;How We Use Collected Information&lt;/h2&gt;
+        &lt;p&gt;Pet Care Pro may collect and use Users\' personal information for the following purposes:&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;To provide and operate the App and its services.&lt;/li&gt;
+            &lt;li&gt;To improve user experience and app functionality.&lt;/li&gt;
+            &lt;li&gt;To send periodic emails and notifications related to app features.&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;h2&gt;Sharing Your Personal Information&lt;/h2&gt;
+        &lt;p&gt;We do not sell, trade, or rent Users personal identification information to others. We may share generic aggregated demographic information not linked to any personal identification information regarding visitors and users with our business partners, trusted affiliates and advertisers for the purposes outlined above.&lt;/p&gt;
+
+        &lt;h2&gt;Contacting Us&lt;/h2&gt;
+        &lt;p&gt;If you have any questions about this Privacy Policy, the practices of this App, or your dealings with this App, please contact us at: &lt;br/&gt; Tech Solution Pvt.Ltd &lt;br/&gt; tech@gmail.com&lt;/p&gt;
+    </string>
+
+</resources>

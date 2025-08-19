@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors (Dark Theme) -->
+    <color name="colorPrimary">#4CAF50</color> <!-- A vibrant green for dark mode primary -->
+    <color name="colorPrimaryVariant">#388E3C</color> <!-- Darker green for status bar in dark mode -->
+    <color name="colorOnPrimary">#FFFFFF</color> <!-- White text on green buttons in dark mode -->
+
+    <!-- Secondary Brand Colors -->
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00796B</color>
+
+    <!-- Standard Colors for Dark Theme -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Custom App Colors for Dark Theme -->
+    <color name="app_background">#121212</color> <!-- Very dark background -->
+    <color name="text_primary">#FFFFFF</color> <!-- White text for primary content -->
+    <color name="text_secondary">#B3B3B3</color> <!-- Lighter gray text for secondary content -->
+    <color name="card_background">#1E1E1E</color> <!-- Slightly lighter dark for cards -->
+    <color name="error_color">#CF6679</color> <!-- Standard Red for errors in dark mode -->
+
+    <color name="green_primary">#4CAF50</color> <!-- A common green for dark mode -->
+    <color name="green_variant">#388E3C</color> <!-- A darker variant for dark mode -->
+    <color name="green_secondary">#81C784</color> <!-- A lighter variant for dark mode -->
+
+    <!-- Bottom Navigation Item Colors (Dark Mode) -->
+    <color name="bottom_nav_item_selector">#B3B3B3</color> <!-- Lighter gray for unselected items in dark mode -->
+    <color name="bottom_nav_item_color_selected">#4CAF50</color> <!-- Primary green for selected item in dark mode -->
+</resources>
